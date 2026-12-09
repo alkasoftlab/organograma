@@ -29,8 +29,16 @@ h2{margin:32px 0 12px;font-size:.85rem;color:var(--accent);letter-spacing:.02em}
   <h1>Integração via webhooks</h1>
   <p class="lead">Conecte o Lawyer Eleven a outras plataformas.</p>
 
-  <h2>O QUE SÃO WEBHOOKS</h2>
+  <h2>O QUE SÃO WEBHOOKS?</h2>
   <div class="card"><p>Os webhooks fazem os sistemas conversarem entre si automaticamente, mantendo as informações sincronizadas, reduzindo o trabalho manual e aumentando a produtividade do escritório.</p></div>
+  <div class="card" style="margin-top:14px"><p>Imagine que você tenha dois sistemas trabalhando juntos: o Lawyer Eleven e o Asaas.</p><p style="margin-top:10px">Um webhook funciona como um aviso automático entre sistemas. Quando algo acontece em um deles, ele avisa o outro imediatamente, sem que alguém precise ficar consultando ou transferindo informações manualmente.</p><p style="margin-top:10px">É como receber uma notificação no celular: em vez de verificar o tempo todo se aconteceu alguma coisa, você recebe um aviso quando há uma novidade.</p></div>
+
+  <style>.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;justify-content:center;margin:0 0 14px}.flow .st{flex:1 1 140px;max-width:170px;background:var(--card);border:1px solid var(--card-b);border-radius:14px;padding:14px 10px;text-align:center;font-size:.85rem;line-height:1.35}.flow .st b{display:block;font-size:1.4rem;margin-bottom:6px}.flow .ar{align-self:center;color:var(--accent);font-weight:700;font-size:1.2rem}@media (max-width:700px){.flow{flex-direction:column;align-items:center}.flow .st{max-width:260px;width:100%}.flow .ar{transform:rotate(90deg)}}</style>
+  <h2>EXEMPLO PRÁTICO: LAWYER ELEVEN + ASAAS</h2>
+  <p style="margin:0 0 14px;color:var(--muted)">Imagine que um cliente pague um boleto emitido pelo Asaas.</p>
+  <div class="flow"><div class="st"><b>💳</b>Cliente paga o boleto no Asaas</div><div class="ar">→</div><div class="st"><b>🔔</b>Asaas envia um aviso automático (Webhook)</div><div class="ar">→</div><div class="st"><b>🔄</b>Lawyer Eleven recebe o aviso</div><div class="ar">→</div><div class="st"><b>✅</b>Financeiro atualiza o pagamento</div><div class="ar">→</div><div class="st"><b>📊</b>Informação atualizada nos dois sistemas</div></div>
+  <div class="card"><h3>O que aconteceu?</h3><p>1. O cliente paga o boleto no Asaas.</p><p style="margin-top:6px">2. O Asaas identifica o pagamento e envia um aviso ao Lawyer Eleven.</p><p style="margin-top:6px">3. O Lawyer Eleven recebe essa informação.</p><p style="margin-top:6px">4. O sistema atualiza o registro financeiro, sem precisar que alguém faça isso manualmente.</p></div>
+
 
   <h2>O QUE VOCÊ FAZ</h2>
   <div class="grid">
